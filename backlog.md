@@ -1,3 +1,12 @@
+# this sprint task
+
+* June 12th - 23rd
+
+|Fix execution timing issue for microservers inside SSG|todo|high|
+|Send state event to client from SSG (WEBRTCUP etc.)|todo|middle|
+|Make yaml config as template and add .gitignore|todo|high|
+|Implement video analyze feature|todo|high|
+
 # backlog
 
 |title|status|priority|
@@ -15,8 +24,4 @@
 |Implement clearP2P feature in SiRu-Client|todo|high|
 |Call ``reject()`` when fetch response is not 2xx|todo|middle|
 |Implement RCTP control feature for streaming plugin|todo|middle|
-|Implement video analyze feature|todo|high|
-|Send state event to client from SSG (WEBRTCUP etc.)|todo|middle|
-|Make yaml config as template and add .gitignore|todo|high|
 |Make it utilize plugins in Janus Gateway other than streaming plugin|todo|low|
-|Fix execution timing issue for microservers inside SSG|todo|high|
