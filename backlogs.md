@@ -1,22 +1,22 @@
 # 
 
-|title|status|issue url|
+|title|status|priority|
 |---|---|---|
-|Write test code|todo|@@@|
-|Add Google Analytics on Sample Page|todo|@@@|
-|Write Japanese Document for overview and getting started|todo|@@@|
-|Add Image/YouTube video and Help page link on Sample Page|todo|@@@|
-|Create sample demo site(not required to setup iot sdk env)|todo|@@@|
-|Fix fetch issue for chunk|todo|@@@|
-|Make it compressive for SiRu-Client|todo|@@@|
-|Make prebuilt site at gh-pages for SiRu-Client|todo|@@@|
-|Write Qiita Document for Japanese Developer|todo|@@@|
-|Write Blog post about applying Edge Computing Scenario|todo|@@@|
-|Implement clearP2P feature in SiRu-Client|todo|@@@|
-|Call ``reject()`` when fetch response is not 2xx|todo|@@@|
-|Implement RCTP control feature for streaming plugin|todo|@@@|
-|Implement video analyze feature|todo|@@@|
-|Send state event to client from SSG (WEBRTCUP etc.)|todo|@@@|
-|Make yaml config as template and add .gitignore|todo|@@@|
-|Make it utilize plugins in Janus Gateway other than streaming plugin|todo|@@@|
-|Fix execution timing issue for microservers inside SSG|todo|@@@|
+|Write test code|todo|middle|
+|Add Google Analytics on Sample Page|todo|high|
+|Write Japanese Document for overview and getting started|todo|middle|
+|Add Image/YouTube video and Help page link on Sample Page|todo|high|
+|Create sample demo site(not required to setup iot sdk env)|todo|low|
+|Fix fetch issue for chunk|todo|middle|
+|Make it compressive for SiRu-Client|todo|middle|
+|Make prebuilt site at gh-pages for SiRu-Client|todo|low|
+|Write Qiita Document for Japanese Developer|todo|middle|
+|Write Blog post about applying Edge Computing Scenario|todo|low|
+|Implement clearP2P feature in SiRu-Client|todo|high|
+|Call ``reject()`` when fetch response is not 2xx|todo|middle|
+|Implement RCTP control feature for streaming plugin|todo|middle|
+|Implement video analyze feature|todo|high|
+|Send state event to client from SSG (WEBRTCUP etc.)|todo|middle|
+|Make yaml config as template and add .gitignore|todo|high|
+|Make it utilize plugins in Janus Gateway other than streaming plugin|todo|low|
+|Fix execution timing issue for microservers inside SSG|todo|high|
