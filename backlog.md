@@ -2,6 +2,8 @@
 
 * June 12th - 23rd
 
+|title|status|priority|
+|---|---|---|
 |Fix execution timing issue for microservers inside SSG|todo|high|
 |Send state event to client from SSG (WEBRTCUP etc.)|todo|middle|
 |Make yaml config as template and add .gitignore|todo|high|
