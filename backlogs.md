@@ -2,4 +2,4 @@
 
 |doing|done|title|repository|
 |---|---|---|---|
-|[]|[]|hoge|@@@|
+|-[ ]|-[ ]|hoge|@@@|
