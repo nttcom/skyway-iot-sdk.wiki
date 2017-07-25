@@ -1,15 +1,15 @@
 # this sprint task
 
-* June 12th - 23rd
-
 |title|status|priority|
 |---|---|---|
-|Send state event to client from SSG (WEBRTCUP etc.)|todo|middle|
 
 # backlog
 
 |title|status|priority|
 |---|---|---|
+|Send state event to client from SSG (WEBRTCUP etc.)|todo|middle|
+|Make docker image|todo|high|
+|Implement body detection and etc.|todo|high|
 |Fix issue for Siru-device. When SSG restart repeatedly, demo apps (metrics) makes lot of traffic|todo|high|
 |Create media publisher (have REST interface to switch 264 stream)|todo|high|
 |Write test code|todo|middle|
