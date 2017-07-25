@@ -4,15 +4,14 @@
 
 |title|status|priority|
 |---|---|---|
-|Fix execution timing issue for microservers inside SSG|todo|high|
 |Send state event to client from SSG (WEBRTCUP etc.)|todo|middle|
-|Make yaml config as template and add .gitignore|todo|high|
-|Implement video analyze feature|todo|high|
 
 # backlog
 
 |title|status|priority|
 |---|---|---|
+|Fix issue for Siru-device. When SSG restart repeatedly, demo apps (metrics) makes lot of traffic|todo|high|
+|Create media publisher (have REST interface to switch 264 stream)|todo|high|
 |Write test code|todo|middle|
 |Add Google Analytics on Sample Page|todo|high|
 |Write Japanese Document for overview and getting started|todo|middle|
