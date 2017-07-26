@@ -4,7 +4,7 @@
 |---|---|---|
 |Fix issue for Siru-device. When SSG restart repeatedly, demo apps (metrics) makes lot of traffic|todo|high|
 |Create media publisher (have REST interface to switch 264 stream)|todo|high|
-|Make it compressive for SiRu-Client|todo|middle|
+|Make it compressive for SiRu-Client|doing|middle|
 
 # backlog
 
