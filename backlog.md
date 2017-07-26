@@ -2,6 +2,9 @@
 
 |title|status|priority|
 |---|---|---|
+|Fix issue for Siru-device. When SSG restart repeatedly, demo apps (metrics) makes lot of traffic|todo|high|
+|Create media publisher (have REST interface to switch 264 stream)|todo|high|
+|Make it compressive for SiRu-Client|todo|middle|
 
 # backlog
 
@@ -10,15 +13,12 @@
 |Send state event to client from SSG (WEBRTCUP etc.)|todo|middle|
 |Make docker image|todo|high|
 |Implement body detection and etc.|todo|high|
-|Fix issue for Siru-device. When SSG restart repeatedly, demo apps (metrics) makes lot of traffic|todo|high|
-|Create media publisher (have REST interface to switch 264 stream)|todo|high|
 |Write test code|todo|middle|
 |Add Google Analytics on Sample Page|todo|high|
 |Write Japanese Document for overview and getting started|todo|middle|
 |Add Image/YouTube video and Help page link on Sample Page|todo|high|
 |Create sample demo site(not required to setup iot sdk env)|todo|low|
 |Fix fetch issue for chunk|todo|middle|
-|Make it compressive for SiRu-Client|todo|middle|
 |Make prebuilt site at gh-pages for SiRu-Client|todo|low|
 |Write Qiita Document for Japanese Developer|todo|middle|
 |Write Blog post about applying Edge Computing Scenario|todo|low|
