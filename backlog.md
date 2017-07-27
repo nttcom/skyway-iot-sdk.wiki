@@ -10,6 +10,7 @@
 
 |title|status|priority|
 |---|---|---|
+|SiRu Client (DeviceManager) does not have unregister method|todo|middle|
 |Send state event to client from SSG (WEBRTCUP etc.)|todo|middle|
 |Make docker image|todo|high|
 |Implement body detection and etc.|todo|high|
